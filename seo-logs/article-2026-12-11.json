@@ -1,0 +1,831 @@
+{
+ "title": "Réception de votre voiture chinoise au port : la checklist complète pour Cotonou, Lomé, Abidjan et Dakar (2026)",
+ "slug": {
+  "_type": "slug",
+  "current": "reception-voiture-chinoise-port-checklist-cotonou-lome-abidjan-dakar-2026"
+ },
+ "seoTitle": "Réception voiture importée au port : checklist complète 2026",
+ "seoDescription": "Voiture chinoise arrivée au port de Cotonou, Lomé, Abidjan ou Dakar ? Documents, inspection, recours en cas de défaut : notre checklist complète 2026.",
+ "excerpt": "Documents, inspection carrosserie, moteur, batterie : la checklist pour réceptionner sans mauvaise surprise votre voiture chinoise au port.",
+ "category": "guides",
+ "tags": [
+  "voiture chinoise",
+  "afrique",
+  "réception véhicule",
+  "importation",
+  "port de Cotonou",
+  "dédouanement"
+ ],
+ "publishedAt": "2026-12-11T07:00:00.000Z",
+ "_coverRef": "image-19ed61c1c2728df6bb34ae9188205248ad8bf574-3840x2880-jpg",
+ "body": [
+  {
+   "_type": "block",
+   "_key": "k1",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k2",
+     "text": "Après 45 à 90 jours d'attente, le message tant espéré arrive enfin : votre voiture chinoise neuve est au port. À Cotonou, Lomé, Abidjan ou Dakar, c'est souvent à ce moment précis que les acheteurs commettent les erreurs les plus coûteuses. Pressés de récupérer leur véhicule, ils signent le bon de livraison sans inspection sérieuse, découvrent une rayure sur le hayon trois jours plus tard, ou réalisent que le numéro de châssis ne correspond pas exactement à celui de la facture… et la douane bloque l'immatriculation. Or une fois le procès-verbal de réception signé, toute réclamation auprès du transporteur ou de l'assureur maritime devient très difficile. Ce guide vous donne la méthode complète utilisée par nos équipes pour réceptionner une voiture neuve 0 km importée de Chine : les documents à réunir avant l'arrivée du navire, la checklist d'inspection point par point à faire sur le quai, les vérifications spécifiques aux modèles hybrides et électriques, et la marche à suivre si vous constatez un défaut. Que vous ayez commandé un Changan CS55 Plus à 13 millions FCFA ou un BYD Seal à 30 millions FCFA, ces vérifications prennent moins d'une heure et peuvent vous éviter des centaines de milliers de francs de frais.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k3",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k4",
+     "text": "Avant l'arrivée du navire : les documents d'importation à préparer",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k5",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k6",
+     "text": "La réception d'une voiture importée commence bien avant le déchargement. Dès que le véhicule quitte le port chinois (Shanghai, Tianjin ou Guangzhou selon l'usine), vous recevez un numéro de connaissement (Bill of Lading, ou B/L). C'est le document central : sans l'original ou sa version « télex release », le transitaire ne peut pas retirer le véhicule. Avec le prix CIF, l'assurance maritime est déjà incluse jusqu'au port de destination, ce qui signifie que tout dommage survenu pendant le transport doit être constaté avant la sortie du terminal pour être indemnisé. Vérifiez dès la réception du B/L que trois informations correspondent exactement entre tous vos documents : le numéro VIN (17 caractères), le nom du consignataire (votre nom ou celui de votre entreprise) et la désignation du modèle. Une seule lettre différente sur le VIN peut bloquer la procédure de dédouanement pendant plusieurs semaines.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k7",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k8",
+     "text": "Le connaissement (B/L) original ou la confirmation de télex release envoyée par la compagnie maritime",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k9",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k10",
+     "text": "La facture commerciale du constructeur ou de l'exportateur, avec le prix CIF en dollars ou en FCFA",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k11",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k12",
+     "text": "La liste de colisage et le certificat de conformité (COC) ou le certificat d'origine chinois",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k13",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k14",
+     "text": "Le certificat d'assurance maritime, à conserver pour toute réclamation éventuelle",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k15",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k16",
+     "text": "Votre pièce d'identité et votre numéro d'identification fiscale (IFU au Bénin, NIF au Togo, compte contribuable en Côte d'Ivoire, NINEA au Sénégal)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k17",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k18",
+     "text": "Le mandat signé autorisant votre transitaire agréé à agir en votre nom auprès de la douane",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k19",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k20",
+     "text": "Côté délais, comptez en moyenne 15 à 21 jours ouvrables de formalités au port de Cotonou et 10 à 15 jours ouvrables au port d'Abidjan, une fois le navire déchargé. Les droits et taxes représentent environ 30 % de la valeur CIF au Bénin et environ 25 % en Côte d'Ivoire. Sur un Jetour X70 facturé 16 millions FCFA CIF, prévoyez donc entre 4 et 4,8 millions FCFA de droits selon le pays. Préparez cette somme avant l'arrivée du navire : chaque jour de stationnement supplémentaire au terminal génère des frais de magasinage qui s'additionnent vite.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k21",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k22",
+     "text": "Inspection extérieure de la voiture neuve sur le quai : la checklist carrosserie",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k23",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k24",
+     "text": "L'inspection doit se faire en plein jour, idéalement le matin avant que la chaleur de Cotonou ou de Lomé ne rende l'exercice pénible, et toujours avant de signer quoi que ce soit. Les véhicules voyagent en conteneur ou en navire roulier (RoRo) : dans les deux cas, les manutentions au chargement et au déchargement sont les moments où les petits chocs se produisent. Faites le tour complet du véhicule deux fois, une fois à 3 mètres pour repérer les déformations de panneaux, une fois à 30 cm pour les rayures fines. Photographiez chaque face de la voiture avec la date visible, ainsi que la plaque VIN gravée sur le montant de pare-brise et celle de la portière conducteur. Ces photos horodatées sont votre meilleure protection en cas de litige avec l'assureur maritime.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k25",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k26",
+     "text": "Peinture : rayures, éclats, différences de teinte entre panneaux, traces de rouille sur les bas de caisse ou les jantes après la traversée",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k27",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k28",
+     "text": "Alignement des portières, du capot et du hayon : un jeu irrégulier peut trahir un choc pendant la manutention",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k29",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k30",
+     "text": "Vitrage et rétroviseurs : impacts, fissures, rétroviseurs électriques qui se replient correctement",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k31",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k32",
+     "text": "Pneumatiques : marque et dimensions conformes à la fiche technique, date de fabrication récente (code DOT), roue de secours et cric présents",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k33",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k34",
+     "text": "Optiques : phares et feux sans buée intérieure ni fissure, feux LED fonctionnels",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k35",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k36",
+     "text": "Soubassement : aucune fuite d'huile, de liquide de refroidissement ou de liquide de frein sous le moteur",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k37",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k38",
+     "text": "Kilométrage : une voiture neuve 0 km affiche normalement entre 5 et 50 km, correspondant aux déplacements en usine et au port",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "image",
+   "_key": "k39",
+   "alt": "Inspection d'un SUV Changan neuf importé de Chine à la réception au port de Cotonou",
+   "asset": {
+    "_type": "reference",
+    "_ref": "image-7d5467a36561f7516d79c4f7f6f2d1b0cf0869f7-3840x2880-jpg"
+   }
+  },
+  {
+   "_type": "block",
+   "_key": "k40",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k41",
+     "text": "Habitacle et équipements : vérifier la conformité avec la commande",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k42",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k43",
+     "text": "Une fois l'extérieur validé, installez-vous au volant et comparez point par point l'équipement réel avec votre bon de commande. Les constructeurs chinois proposent souvent plusieurs finitions d'un même modèle, et la différence entre une version « Comfort » et une version « Luxury » peut représenter 1 à 3 millions FCFA. Vérifiez la sellerie (tissu, simili-cuir ou cuir), le toit ouvrant ou panoramique, la taille de l'écran central, la caméra 360°, le régulateur adaptatif et les sièges électriques. La langue du système multimédia est un point crucial : de nombreux véhicules sortent d'usine configurés en chinois. Demandez si le passage en français ou en anglais a été effectué avant l'expédition ; sinon, notez-le sur le procès-verbal pour que l'intervention soit prise en charge.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k44",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k45",
+     "text": "Climatisation : la faire tourner au maximum pendant 10 minutes, l'air doit descendre sous 10 °C en sortie de bouche, indispensable sous les 35 °C d'Abidjan",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k46",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k47",
+     "text": "Système multimédia : langue, Bluetooth, Apple CarPlay ou Android Auto, radio FM qui capte les stations locales",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k48",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k49",
+     "text": "Vitres électriques, verrouillage centralisé, clés (en général deux clés ou deux cartes NFC fournies)",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k50",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k51",
+     "text": "Ceintures, airbags (aucun voyant allumé au tableau de bord), frein de stationnement électrique",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k52",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k53",
+     "text": "Documents de bord : manuel d'utilisation, carnet de garantie constructeur, carte SD de navigation si prévue",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k54",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k55",
+     "text": "Accessoires : tapis, triangle de signalisation, kit anti-crevaison ou roue de secours",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k56",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k57",
+     "text": "Moteur, batterie et essai : les contrôles mécaniques avant de quitter le port",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k58",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k59",
+     "text": "Avant de démarrer, ouvrez le capot et vérifiez les niveaux : huile moteur entre les repères minimum et maximum, liquide de refroidissement au niveau, liquide de frein clair. La batterie 12 V est le point faible classique des voitures neuves importées : après plusieurs semaines immobilisées dans un navire, elle peut être déchargée. Si le démarrage est hésitant, faites-la tester avant de partir, un remplacement coûte entre 60 000 et 120 000 FCFA à Cotonou ou à Dakar. Démarrez ensuite le moteur et laissez-le tourner au ralenti 5 minutes. Le tableau de bord ne doit afficher aucun voyant d'alerte une fois les contrôles initiaux terminés. Écoutez le moteur : un SUV comme le Changan CS75 Plus, équipé d'un 1.5 turbo de 178 ch, doit tourner rond, sans cliquetis ni sifflement anormal. Si l'enceinte portuaire le permet, effectuez quelques mètres pour tester freins, direction et boîte de vitesses, y compris la marche arrière.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k60",
+   "style": "blockquote",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k61",
+     "text": "Conseil d'expert : ne mettez jamais plus de 20 litres de carburant au premier plein si vous devez attendre l'immatriculation plusieurs jours. Et pour un modèle turbo, utilisez du super de bonne qualité dès le premier plein : la consommation réelle d'un SUV compact comme le Jetour Dashing tourne autour de 7,5 à 8,5 L/100 km en ville à Lomé ou Abidjan.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k62",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k63",
+     "text": "Cas particulier : réception d'une voiture hybride ou électrique chinoise",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k64",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k65",
+     "text": "Pour un BYD Atto 3, un BYD Dolphin ou un BYD Song Plus DM-i hybride rechargeable, ajoutez trois vérifications. D'abord le niveau de charge de la batterie de traction : les constructeurs expédient généralement les véhicules avec 30 à 50 % de charge ; un niveau très bas (sous 10 %) doit être signalé. Ensuite, vérifiez la présence du chargeur portable (prise domestique) et, le cas échéant, de l'adaptateur V2L qui permet d'alimenter des appareils électriques depuis la voiture, très utile lors des coupures de courant. Enfin, demandez un relevé de l'état de santé de la batterie (SOH) via l'écran ou l'outil de diagnostic : il doit être proche de 100 % sur un véhicule neuf.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "image",
+   "_key": "k66",
+   "alt": "Voiture électrique BYD neuve 0 km livrée en Afrique de l'Ouest, contrôle de la batterie à la réception",
+   "asset": {
+    "_type": "reference",
+    "_ref": "image-b7e192d67e0c6fa9d75d8744e11655fe4293b8ee-3840x2880-jpg"
+   }
+  },
+  {
+   "_type": "block",
+   "_key": "k67",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k68",
+     "text": "Défaut constaté à la livraison : comment faire valoir vos droits",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k69",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k70",
+     "text": "Si vous repérez un dommage ou une non-conformité, ne refusez pas le véhicule sur un coup de tête et, surtout, ne signez pas un bon de livraison « sans réserve ». La procédure correcte tient en quatre étapes. Notez précisément chaque défaut sur le procès-verbal de réception ou le bon de sortie, avec la mention « sous réserve » suivie de la description (exemple : « rayure de 8 cm sur aile avant gauche »). Photographiez et filmez le défaut avec un repère visuel. Informez votre importateur par écrit, par WhatsApp ou par e-mail, dans les 24 à 72 heures, en joignant les photos. Enfin, conservez tous les documents : l'assurance maritime incluse dans le prix CIF couvre généralement les avaries de transport, à condition que la réserve ait été formulée à la livraison. Pour un défaut de fabrication (électronique, moteur, boîte), c'est la garantie constructeur qui s'applique, en général 3 à 5 ans ou 100 000 à 150 000 km selon la marque.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k71",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k72",
+     "text": "Récapitulatif des coûts et délais de réception par port en Afrique de l'Ouest",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k73",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k74",
+     "text": "Voici un ordre de grandeur pour cinq modèles courants livrés dans les principaux ports de la région, de la commande à la sortie du port. Les prix CIF sont ceux de notre catalogue ; les droits sont estimés à partir des taux moyens indiqués plus haut.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k75",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k76",
+     "text": "Changan Alsvin, berline (8 à 10 millions FCFA CIF) : environ 2,4 à 3 millions FCFA de droits au Bénin, sortie du port de Cotonou en 15 à 21 jours ouvrables",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k77",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k78",
+     "text": "Changan CS35 Plus, SUV compact (10 à 13 millions FCFA CIF) : environ 2,5 à 3,3 millions FCFA de droits en Côte d'Ivoire, sortie à Abidjan en 10 à 15 jours ouvrables",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k79",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k80",
+     "text": "Haval H6, SUV familial (17 à 21 millions FCFA CIF) : environ 5,1 à 6,3 millions FCFA de droits au Bénin",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k81",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k82",
+     "text": "BYD Atto 3, électrique (22 à 28 millions FCFA CIF) : renseignez-vous auprès de votre transitaire sur les éventuels allègements fiscaux accordés aux véhicules électriques à Lomé ou Dakar",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k83",
+   "style": "normal",
+   "markDefs": [],
+   "listItem": "bullet",
+   "level": 1,
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k84",
+     "text": "GWM Poer, pick-up (18 à 24 millions FCFA CIF) : véhicule utilitaire, vérifiez la catégorie douanière avant l'arrivée pour éviter un reclassement",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k85",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k86",
+     "text": "Dans tous les cas, l'immatriculation et la carte grise s'ajoutent après la sortie du port. Au total, entre la commande et le premier trajet sur les routes de Cotonou, Lomé, Abidjan ou Dakar, il faut compter environ 2 à 4 mois.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k87",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k88",
+     "text": "Questions fréquentes sur la réception d'une voiture chinoise au port",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k89",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k90",
+     "text": "Combien de temps faut-il pour sortir une voiture du port de Cotonou ?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k91",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k92",
+     "text": "Une fois le navire déchargé, comptez 15 à 21 jours ouvrables pour les formalités douanières au port de Cotonou, à condition que tous les documents soient conformes : connaissement, facture commerciale, certificat d'origine et identifiant fiscal IFU. Les droits, d'environ 30 % de la valeur CIF, doivent être payés avant la sortie. Un VIN mal retranscrit ou un document manquant peut ajouter une à trois semaines et des frais de magasinage.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k93",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k94",
+     "text": "Que vérifier en priorité quand on réceptionne une voiture neuve importée ?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k95",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k96",
+     "text": "Commencez par le numéro VIN : il doit correspondre exactement au connaissement et à la facture. Inspectez ensuite la carrosserie en plein jour, le kilométrage (moins de 50 km), les pneus et la présence des deux clés. Démarrez le moteur pour vérifier l'absence de voyant d'alerte, testez la climatisation au maximum et contrôlez la batterie 12 V. Photographiez tout avant de signer le bon de livraison.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k97",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k98",
+     "text": "Que faire si la voiture arrive rayée ou endommagée au port ?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k99",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k100",
+     "text": "Ne signez jamais le bon de livraison sans réserve. Inscrivez chaque défaut précisément sur le procès-verbal, photographiez-le avec la date visible et prévenez votre importateur par écrit sous 72 heures. Avec un achat au prix CIF, l'assurance maritime couvre les avaries survenues pendant le transport, mais l'indemnisation dépend presque toujours de cette réserve écrite formulée au moment de la réception sur le quai.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k101",
+   "style": "h3",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k102",
+     "text": "Une voiture neuve importée de Chine peut-elle avoir des kilomètres au compteur ?",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k103",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k104",
+     "text": "Oui, c'est normal dans une certaine limite. Une voiture neuve 0 km affiche généralement entre 5 et 50 kilomètres à l'arrivée : ce sont les essais de fin de chaîne en usine, les déplacements vers le parc de stockage et les manœuvres d'embarquement et de débarquement au port. Au-delà de 100 km sans explication écrite, demandez des précisions à votre importateur et mentionnez le kilométrage relevé sur le procès-verbal.",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k105",
+   "style": "h2",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k106",
+     "text": "Réceptionnez votre voiture chinoise en toute sérénité",
+     "marks": []
+    }
+   ]
+  },
+  {
+   "_type": "block",
+   "_key": "k107",
+   "style": "normal",
+   "markDefs": [],
+   "children": [
+    {
+     "_type": "span",
+     "_key": "k108",
+     "text": "Une réception bien préparée tient en trois règles : des documents cohérents avant l'arrivée du navire, une inspection méthodique sur le quai et des réserves écrites en cas de défaut. Ces réflexes protègent un investissement de 8 à 45 millions FCFA et vous évitent des semaines de blocage. Chez voitureschinoises.com, chaque véhicule neuf 0 km est expédié avec un dossier documentaire vérifié, et nos équipes vous accompagnent jusqu'à la sortie du port à Cotonou, Lomé, Abidjan ou Dakar. Consultez notre catalogue sur voitureschinoises.com ou écrivez-nous sur WhatsApp au +229 41 76 53 41 pour recevoir un devis CIF personnalisé sous 24 h.",
+     "marks": []
+    }
+   ]
+  }
+ ]
+}
