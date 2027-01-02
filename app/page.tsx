@@ -31,7 +31,7 @@ export default async function Home() {
   return (
     <>
       <SchemaOrg />
-      <Nav dark />
+      <Nav dark csgLogo />
       <Hero
         line1={settings?.heroLine1}
         line2={settings?.heroLine2}

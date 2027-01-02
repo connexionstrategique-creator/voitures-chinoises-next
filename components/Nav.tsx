@@ -5,7 +5,7 @@ import Link from "next/link";
 
 const SearchOverlay = lazy(() => import("./SearchOverlay"));
 
-export default function Nav({ dark }: { dark?: boolean }) {
+export default function Nav({ dark, csgLogo }: { dark?: boolean; csgLogo?: boolean }) {
   const [open, setOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const closeMenu = () => setOpen(false);
@@ -24,6 +24,17 @@ export default function Nav({ dark }: { dark?: boolean }) {
               priority
             />
           </Link>
+          {/* Logo blanc + icône rouge : à n'utiliser que sur le menu sombre */}
+          {csgLogo && (
+            <Image
+              className="nav-logo-csg"
+              src="/logo-connexion-strategique.svg"
+              alt="Connexion Stratégique"
+              width={124}
+              height={32}
+              loading="eager"
+            />
+          )}
         </div>
 
         <ul className={`nav-links${open ? " open" : ""}`} id="navLinks">
