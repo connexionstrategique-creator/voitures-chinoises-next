@@ -33,7 +33,7 @@ export const metadata: Metadata = {
       "BYD, Changan, Jetour et 20 marques. Neuf 0km, livré CIF vers Cotonou · Lomé · Abidjan · Dakar. Commandez directement depuis l'usine.",
     images: [
       {
-        url: "https://res.cloudinary.com/daol8mzeg/image/upload/w_1200,h_630,c_fill/v1772665987/LOGO_VOITURES_CHINOISE_ROUGE_600x_pfafuh.png",
+        url: "/partage-voitures-chinoises.png",
         width: 1200,
         height: 630,
       },
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     description:
       "BYD, Changan, Jetour et 20 marques. Neuf 0km, livré CIF vers Cotonou · Lomé · Abidjan · Dakar.",
     images: [
-      "https://res.cloudinary.com/daol8mzeg/image/upload/w_1200,h_630,c_fill/v1772665987/LOGO_VOITURES_CHINOISE_ROUGE_600x_pfafuh.png",
+      "/partage-voitures-chinoises.png",
     ],
   },
 };

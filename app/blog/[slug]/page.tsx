@@ -380,7 +380,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       "publisher": {
         "@type": "Organization",
         "name": "Voitures Chinoises",
-        "logo": { "@type": "ImageObject", "url": "https://res.cloudinary.com/daol8mzeg/image/upload/v1772665987/LOGO_VOITURES_CHINOISE_ROUGE_600x_pfafuh.png" }
+        "logo": { "@type": "ImageObject", "url": "https://www.voitureschinoises.com/logo-voitures-chinoises.png" }
       },
       "description": post!.excerpt || "",
       "mainEntityOfPage": { "@type": "WebPage", "@id": `https://www.voitureschinoises.com/blog/${slug}` },

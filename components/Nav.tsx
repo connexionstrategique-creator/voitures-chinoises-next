@@ -16,11 +16,10 @@ export default function Nav({ dark, csgLogo }: { dark?: boolean; csgLogo?: boole
         <div className="nav-logo">
           <Link href="/">
             <Image
-              src="https://res.cloudinary.com/daol8mzeg/image/upload/v1772665987/LOGO_VOITURES_CHINOISE_ROUGE_600x_pfafuh.png"
+              src="/logo-voitures-chinoises.png"
               alt="Voitures Chinoises"
-              width={200}
-              height={54}
-              style={{ height: "54px", width: "auto" }}
+              width={600}
+              height={280}
               priority
             />
           </Link>

@@ -154,13 +154,12 @@ export default function Car3DViewer({ title, src, isInterior }: Car3DViewerProps
         }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="https://res.cloudinary.com/daol8mzeg/image/upload/v1772665987/LOGO_VOITURES_CHINOISE_ROUGE_600x_pfafuh.png"
+            src="/logo-voitures-chinoises.png"
             alt="Voitures Chinoises"
-            style={{ width: 140, height: 140, objectFit: "contain" }}
+            style={{ width: 140, height: "auto" }}
           />
           <div style={{ textAlign: "center" }}>
             <div style={{ fontSize: 11, color: "rgba(255,255,255,0.7)", letterSpacing: "0.18em", fontWeight: 700 }}>VOITURES CHINOISES</div>
-            <div style={{ fontSize: 9, color: "rgba(255,255,255,0.35)", letterSpacing: "0.12em", marginTop: 2 }}>BY CONNEXION STRATÉGIQUE</div>
           </div>
           <div style={{
             width: 48, height: 48, borderRadius: "50%",

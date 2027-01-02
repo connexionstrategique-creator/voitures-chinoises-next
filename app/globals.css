@@ -53,12 +53,13 @@ html, body { overflow-x:clip; max-width:100%; }
   nav.nav--dark .nav-links a:hover { color:#fff; }
   nav.nav--dark .nav-burger span { background:#fff; }
   .nav-logo { margin-bottom:0; }
-  .nav-logo img { height:48px; display:block; }
+  .nav-logo img { height:46px; width:auto; display:block; }
   /* Accueil : logo Connexion Stratégique à côté du logo Voitures Chinoises */
   .nav-logo:has(.nav-logo-csg) { display:flex; align-items:center; gap:22px; flex-shrink:0; }
   .nav-logo img.nav-logo-csg { height:32px; width:auto; }
   @media(min-width:961px) and (max-width:1240px){
     nav:has(.nav-logo-csg) { padding:0 28px; }
+    .nav-logo:has(.nav-logo-csg) a img { height:40px; }
     .nav-logo:has(.nav-logo-csg) { gap:16px; }
     .nav-logo img.nav-logo-csg { height:25px; }
     .nav-logo:has(.nav-logo-csg) ~ .nav-links { gap:clamp(16px, 2vw, 26px); }
